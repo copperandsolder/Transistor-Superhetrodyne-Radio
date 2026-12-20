@@ -6,4 +6,4 @@ There are two versions: the first one uses transformers for the audio output sta
 
 ![ESD Bench](IMG_5011.jpg)
 
-![With lid off](IMG_5008.jpg)
+![With lid off](Transistor-Superhetrodyne-Radio/blob/main/IMG_5008.JPG)
